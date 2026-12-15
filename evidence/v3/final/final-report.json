@@ -1,0 +1,544 @@
+{
+  "records": [
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 9,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 9094.546875,
+      "documentHeight": 9095,
+      "screenshot": "390-home.png",
+      "sha256": "48dff1bcf3b2e0364b5e6a12d1940b868a470bd1d55966dc81061e98b675b442"
+    },
+    {
+      "route": "/about",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 2610.359375,
+      "documentHeight": 2610,
+      "screenshot": "390-about.png",
+      "sha256": "0c7dc75059b67571f1bd4c0e4d0e2b3c517898cec0deae385030ea125d730514"
+    },
+    {
+      "route": "/blog",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 1597.296875,
+      "documentHeight": 1597,
+      "screenshot": "390-blog.png",
+      "sha256": "57fc2496f167ce86d0b0544d771ffe848282d7da4f3fe40613149c044ba3b5f5"
+    },
+    {
+      "route": "/help",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 3,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 1314.6875,
+      "documentHeight": 1315,
+      "screenshot": "390-help.png",
+      "sha256": "3bff8f293e171f9fe7248d8d493e4e96ab3e6f8dcc1d5aebd5e0cbeae106d989"
+    },
+    {
+      "route": "/terms",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 844,
+      "documentHeight": 844,
+      "screenshot": "390-terms.png",
+      "sha256": "f22b5b3aec0b8e4c111453f9f9d49c63193c67df03a1812141b6363bc3c0e24a"
+    },
+    {
+      "route": "/privacy",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 844,
+      "documentHeight": 844,
+      "screenshot": "390-privacy.png",
+      "sha256": "480c481598dba9d4fde1b0eb8527bd63bb82188e2b2c0659497bff32c7118e4e"
+    },
+    {
+      "route": "/eula",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 844,
+      "documentHeight": 844,
+      "screenshot": "390-eula.png",
+      "sha256": "d6992229d443cd383d3ef1f6aadf8dcfb4b49adcedf32315b7423c01e3ce3f78"
+    },
+    {
+      "route": "/blog/introducing-gaidly",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 860.984375,
+      "documentHeight": 861,
+      "screenshot": "390-blog-introducing-gaidly.png",
+      "sha256": "b1f828b9887f2c1e5e09a4f30a5f328798e3d54df5cdd79ac26153504cafa974"
+    },
+    {
+      "route": "/blog/introducing-events-on-gaidly",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 844,
+      "documentHeight": 844,
+      "screenshot": "390-blog-introducing-events-on-gaidly.png",
+      "sha256": "0a7172a412b41fd2dafeac5ccd1db5732bff97d997516a4b46d1312911cbe778"
+    },
+    {
+      "route": "/articles/troubleshooting",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 16,
+      "footerBottom": 844,
+      "documentHeight": 844,
+      "screenshot": "390-articles-troubleshooting.png",
+      "sha256": "c5c0274dd9f627076d16b18c4b92ad867fa346db8fbd26c29b860124660d9472"
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 9,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 6722.640625,
+      "documentHeight": 6723,
+      "screenshot": "768-home.png",
+      "sha256": "eb239765d1bdb36962507ed5629e04fbffeaae0b4340c3e01136c9f6c0aa8db2"
+    },
+    {
+      "route": "/about",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 2114.09375,
+      "documentHeight": 2114,
+      "screenshot": "768-about.png",
+      "sha256": "b2743602d0264b523c402b2f7ac2b8a355a6765254cbc9cb39a150c65b50d7af"
+    },
+    {
+      "route": "/blog",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1603.328125,
+      "documentHeight": 1603,
+      "screenshot": "768-blog.png",
+      "sha256": "90e5a186ad86fb64dc5bba1cf5a348bdf357d1b87bb5b76ecfb8fc1c6b0775b4"
+    },
+    {
+      "route": "/help",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 3,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1221.3125,
+      "documentHeight": 1221,
+      "screenshot": "768-help.png",
+      "sha256": "bd8f26d5fcdab16dc54a8dafba9c39312836f27ec343ca8558f351c4d785069b"
+    },
+    {
+      "route": "/terms",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-terms.png",
+      "sha256": "ee1f2c492c732c5c1945ef9c23016786e8bc62f3eb249ee8176b27fc692656d8"
+    },
+    {
+      "route": "/privacy",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-privacy.png",
+      "sha256": "0c346c0d0ed763aae37201d9ea9c3a8bc046f902a8384d0219a3fc8c7809291c"
+    },
+    {
+      "route": "/eula",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-eula.png",
+      "sha256": "49f10a8e4cca71b4169c71c627fe7bad508ec39719063432db755e87bb491c5d"
+    },
+    {
+      "route": "/blog/introducing-gaidly",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-blog-introducing-gaidly.png",
+      "sha256": "8a8ac63239752b51af14c496a451e7985f0f3f224d2f6e485cebec957691bd37"
+    },
+    {
+      "route": "/blog/introducing-events-on-gaidly",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-blog-introducing-events-on-gaidly.png",
+      "sha256": "67f166a90b96b3d03bb2d626d48a8b85def4da19a87cb5425985250a612d6857"
+    },
+    {
+      "route": "/articles/troubleshooting",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 23.03125,
+      "footerBottom": 1024,
+      "documentHeight": 1024,
+      "screenshot": "768-articles-troubleshooting.png",
+      "sha256": "97c2e32793995402492ab1c318b8c71499c772efc5ea02700aa41b5cad32a6f1"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 9,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 6230.359375,
+      "documentHeight": 6230,
+      "screenshot": "1440-home.png",
+      "sha256": "8696789c76e9379d2fe1bb3639366229770a4ee52b5572246ce80a0f0a60b88b"
+    },
+    {
+      "route": "/about",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 2282.03125,
+      "documentHeight": 2282,
+      "screenshot": "1440-about.png",
+      "sha256": "33f998e89a1230786b7bef433e7e37996ebc2c8851930874e0b29f2cf1eb6a3c"
+    },
+    {
+      "route": "/blog",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 4,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 2165.6875,
+      "documentHeight": 2166,
+      "screenshot": "1440-blog.png",
+      "sha256": "3258e518c3831146922fcf70b2f699c883a0bab5f64903afb48397e300ca0c59"
+    },
+    {
+      "route": "/help",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 3,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 1661.9375,
+      "documentHeight": 1662,
+      "screenshot": "1440-help.png",
+      "sha256": "52c41b97bfdd58689bae1537748a91db47370b721d7c9f4074dcbbe0dbf08747"
+    },
+    {
+      "route": "/terms",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-terms.png",
+      "sha256": "ffcea620a332f8d973f737b879ec2d958a073f8d2239a65daf1cc853a0a5b758"
+    },
+    {
+      "route": "/privacy",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-privacy.png",
+      "sha256": "4299aa76dc4c45e42c3c41e84e01efbe5a38efc78151293833078c5fbbd13457"
+    },
+    {
+      "route": "/eula",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-eula.png",
+      "sha256": "c6e2317b82131ebb19445c56c28370e4de9b1b9e9913e9f1d2540aa8e66642eb"
+    },
+    {
+      "route": "/blog/introducing-gaidly",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-blog-introducing-gaidly.png",
+      "sha256": "c6b6b25eda964058ea88d73e5272b297a55bacfc6bbae5724c971f23ba23bcca"
+    },
+    {
+      "route": "/blog/introducing-events-on-gaidly",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-blog-introducing-events-on-gaidly.png",
+      "sha256": "1c450f77908fc5b7add69e9b697a209156d67327eb87a6a4694083988a5e4074"
+    },
+    {
+      "route": "/articles/troubleshooting",
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "sections": 1,
+      "h1": 1,
+      "headingLeft": 152,
+      "footerBottom": 923.53125,
+      "documentHeight": 924,
+      "screenshot": "1440-articles-troubleshooting.png",
+      "sha256": "6dca75fa0b671f604698fa201faeff309c4b1603c540d519d8a0bac7fbd53cf4"
+    }
+  ],
+  "functional": [
+    {
+      "width": 390,
+      "check": "404",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "mobile download link",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "mobile menu",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "planner",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "destination filters",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "feature switch",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "creator form local only",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "newsletter local only",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "cookie notice",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "blog filter",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "check": "help filter",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "404",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "planner",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "destination filters",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "feature switch",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "creator form local only",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "newsletter local only",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "cookie notice",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "blog filter",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "check": "help filter",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "404",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "planner",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "destination filters",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "feature switch",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "creator form local only",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "newsletter local only",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "cookie notice",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "blog filter",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "check": "help filter",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "comparison": "local baseline only; original images unavailable"
+}

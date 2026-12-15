@@ -1,0 +1,43 @@
+{
+  "status": "PASS_LOCAL_V3_ACCEPTANCE",
+  "baseline": {
+    "run": 49503234783,
+    "artifact": 16860917121,
+    "archive_sha256": "5886397df385d5f4c310db775e90a853311998e4e186be5a64a892fa58092b22",
+    "screenshots": 30,
+    "functional": 28
+  },
+  "final": {
+    "run": 49504099194,
+    "implementation_commit": "2c74403c25f8efebed93a218ed6f80e12cfc27f8",
+    "screenshots": 30,
+    "functional": 29,
+    "javascript_page_errors": 0,
+    "external_browser_requests": 0,
+    "viewport_geometry": 30,
+    "png_sha256_verified": 30,
+    "changed_screenshots": 18
+  },
+  "gates": {
+    "evidence_integrity": "PASS",
+    "local_production_build": "PASS",
+    "local_browser": "PASS",
+    "responsive_geometry": "PASS",
+    "local_visual_baseline": "PASS_CAPTURE_AND_GEOMETRY",
+    "reference_page_gutters": "PASS",
+    "footer_alignment": "PASS",
+    "mobile_download_link": "PASS",
+    "original_source_maps": "HOLD_HTTP_403",
+    "original_module_ids": "HOLD",
+    "original_css_values": "HOLD",
+    "original_motion_and_media": "HOLD",
+    "original_api_contracts": "HOLD",
+    "original_visual_parity": "HOLD_NO_REFERENCE_IMAGES",
+    "public_deployment": "NOT_RUN"
+  },
+  "limitations": [
+    "Chromium only; reduced motion only; no pixel comparison to original; visual hash change is not a parity score.",
+    "Manual baseline montage review identified local presentation defects; final screenshot content review is separate from automated acceptance.",
+    "Original source and assets not fetched."
+  ]
+}
