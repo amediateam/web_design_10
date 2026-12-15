@@ -1,8 +1,5 @@
 name: GAIDLY V2 evidence and Next architecture
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths: ['scripts/audit_v2.py','scripts/test_audit_v2.py','next-preview/**','.github/workflows/recovery-v2.yml']
   workflow_dispatch:
 permissions:
   contents: read

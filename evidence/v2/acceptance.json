@@ -1,0 +1,43 @@
+{
+  "run": 49500515714,
+  "implementation_commit": "764513b669c6b417bc85ad1b7223df41b13e9c91",
+  "evidence_commit": "fa9fd4db6b3e7c2d96c3d51e94927f56c01fe636",
+  "artifacts": [
+    16859373533,
+    16859881434
+  ],
+  "gates": {
+    "v1_archive": "PASS",
+    "framework": "PASS_OBSERVED_NEXT_RSC_TURBOPACK",
+    "source_maps": "HOLD_HTTP_403",
+    "module_boundaries": "HOLD",
+    "next_build": "PASS",
+    "vite_regression": "PASS",
+    "http_routes": "PASS_10_200_1_404",
+    "lockfile_preservation": "PASS",
+    "browser_behavior": "NOT_RUN",
+    "visual_parity": "NOT_RUN",
+    "public_deploy": "NOT_RUN"
+  },
+  "audit": {
+    "requests": 58,
+    "counts": {
+      "robots:200": 1,
+      "page:200": 10,
+      "js:200": 34,
+      "css:200": 12,
+      "map:403": 1
+    },
+    "stop_reason": "HTTP 403",
+    "queued_remaining": 45,
+    "edges": 847,
+    "media_references": 188,
+    "unique_js": 28,
+    "unique_css": 12
+  },
+  "limitations": [
+    "Literal reference extraction can truncate deployment query values; six duplicate JS fetches are deduplicated by SHA256. No additional original requests after the 403.",
+    "CSS counts are lexical counts not parsed CSS AST. JS markers are not runtime measurements.",
+    "No original module factories, source bodies or media copied. V2 audit not an exhaustive bundle recovery."
+  ]
+}

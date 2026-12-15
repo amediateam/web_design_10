@@ -1,7 +1,5 @@
 name: GAIDLY V1 recovery checks
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
