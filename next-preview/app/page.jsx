@@ -1,0 +1,3 @@
+import Planner from '../components/Planner';
+import Signup from '../components/Signup';
+export default function Home(){return <><section className="hero"><p>Recovery laboratory</p><h1>Find a place. Make a plan.</h1><p>Local interface preview with synthetic data.</p></section><Planner/><section><h2>Explore destinations</h2><p>Travel cards and original media remain under investigation.</p></section><section id="creators"><h2>Creator tools</h2><Signup kind="creator"/></section><section><h2>Newsletter</h2><Signup kind="newsletter"/></section></>}

@@ -1,0 +1,3 @@
+'use client';
+import {useState} from 'react';
+export default function Signup({kind}){const [status,setStatus]=useState('');return <form onSubmit={e=>{e.preventDefault();setStatus('Preview only. Nothing was submitted.')}}><label>Email <input type="email" required autoComplete="email"/></label><button type="submit">{kind==='creator'?'Join waitlist':'Subscribe'}</button><p role="status">{status}</p></form>}

@@ -1,0 +1,99 @@
+name: GAIDLY V2 evidence and Next architecture
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/audit_v2.py','scripts/test_audit_v2.py','next-preview/**','.github/workflows/recovery-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: python3 scripts/audit_v2.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: production-metadata-v2
+          path: evidence/v2/audit.json
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: provisional-build-lock
+          run-id: 49498193695
+          github-token: ${{ github.token }}
+          path: .
+      - run: npm ci --no-audit --no-fund && npm test && npm run build
+      - run: |
+          cd next-preview
+          if test -f package-lock.json; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+          npm run build
+          node -e "console.log(JSON.stringify(Object.fromEntries(['next','react','react-dom'].map(x=>[x,require(x+'/package.json').version]))))"
+      - run: |
+          cd next-preview
+          npm run start -- --port 4173 > /tmp/gaidly-next.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://localhost:4173/ >/tmp/home.html; then break; fi; sleep 1; done
+          for p in / /about /blog /help /terms /privacy /eula /blog/introducing-gaidly /blog/introducing-events-on-gaidly /articles/troubleshooting; do
+            code=$(curl -sS -o /tmp/route.html -w '%{http_code}' "http://localhost:4173$p")
+            echo "$p $code"; test "$code" = 200; grep -q 'Travel preview' /tmp/route.html
+          done
+          code=$(curl -sS -o /tmp/route.html -w '%{http_code}' http://localhost:4173/unknown)
+          echo "/unknown $code"; test "$code" = 404
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v2-lockfiles
+          path: |
+            package-lock.json
+            next-preview/package-lock.json
+  preserve:
+    needs: [audit,build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: production-metadata-v1
+          run-id: 49498193695
+          github-token: ${{ github.token }}
+          path: evidence/v1
+      - uses: actions/download-artifact@v4
+        with:
+          name: production-metadata-v2
+          path: evidence/v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: v2-lockfiles
+          path: .
+      - name: Preserve metadata and lockfiles
+        run: |
+          test -f package-lock.json
+          test -f next-preview/package-lock.json
+          test -f evidence/v1/audit.json
+          test -f evidence/v2/audit.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git add package-lock.json next-preview/package-lock.json evidence/v1/audit.json evidence/v2/audit.json
+          if git diff --cached --quiet; then echo "Already preserved"; else git commit -m "Preserve V1/V2 audit evidence and tested lockfiles"; git push origin HEAD:refs/heads/recovery/production-audit; fi

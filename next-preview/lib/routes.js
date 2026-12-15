@@ -1,0 +1,3 @@
+export const origin='https://www.gaidly.com';
+export const routes=[['/about','About'],['/blog','Blog'],['/help','Help'],['/terms','Terms'],['/privacy','Privacy'],['/eula','EULA']].map(([path,label])=>({path,label}));
+export const articles=[['/blog/introducing-gaidly','Introducing the app'],['/blog/introducing-events-on-gaidly','Events'],['/articles/troubleshooting','Troubleshooting']].map(([path,label])=>({path,label}));
