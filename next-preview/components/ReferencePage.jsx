@@ -1,3 +1,3 @@
 import Link from 'next/link';
 import {origin,articles} from '../lib/routes';
-export default function ReferencePage({path,title}){return <section><h1>{title}</h1><p>Original content not reconstructed.</p><a href={origin+path}>Read the original page</a>{['/blog','/help'].includes(path)&&<ul>{articles.filter(a=>a.path.startsWith(path==='/blog'?'/blog/':'/articles/')).map(a=><li key={a.path}><Link href={a.path}>{a.label}</Link></li>)}</ul>}</section>}
+export default function ReferencePage({path,title}){return <section className="section reference-page"><h1>{title}</h1><p>Original content not reconstructed.</p><a href={origin+path}>Read the original page</a>{['/blog','/help'].includes(path)&&<ul>{articles.filter(a=>a.path.startsWith(path==='/blog'?'/blog/':'/articles/')).map(a=><li key={a.path}><Link href={a.path}>{a.label}</Link></li>)}</ul>}</section>}

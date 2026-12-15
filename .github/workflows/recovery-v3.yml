@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   verify:
     runs-on: ubuntu-24.04
@@ -34,8 +35,46 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do if curl -fsS http://localhost:4173/ >/dev/null; then break; fi; sleep 1; done
           NODE_PATH="$RUNNER_TEMP/gaidly-qa/node_modules" node qa/v3-browser.cjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: gaidly-v3-local-browser
+          run-id: 49503234783
+          github-token: ${{ github.token }}
+          path: /tmp/gaidly-v3-baseline
+      - name: Validate complete before and after evidence
+        run: python3 scripts/accept_v3.py /tmp/gaidly-v3-baseline evidence/v3/browser
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: gaidly-v3-local-browser
-          path: evidence/v3/browser/
+          path: |
+            evidence/v3/browser/
+            evidence/v3/final/
+  preserve:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: gaidly-v3-local-browser
+          path: /tmp/final-v3
+      - name: Preserve final evidence
+        run: |
+          test -f /tmp/final-v3/final/acceptance.json
+          mkdir -p evidence/v3/final
+          cp /tmp/final-v3/final/* evidence/v3/final/
+          cp evidence/v3/final/acceptance.json evidence/v3/acceptance.json
+          python3 scripts/record_v3.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git add evidence/v3/final evidence/v3/acceptance.json RECOVERY_V3.md
+          git commit -m 'Preserve V3 final browser acceptance evidence'
+          git push origin HEAD:refs/heads/recovery/production-audit

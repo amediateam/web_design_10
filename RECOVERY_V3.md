@@ -9,3 +9,6 @@ Offline evidence validator, Vite tests/build, Next npm ci/build, Playwright Chro
 
 ## CI repair
 Run 49503074531: evidence verification, Vite and Next build PASS; browser install FAILED because ubuntu-latest resolved Ubuntu 26.04, unsupported by pinned Playwright 1.51.1. Pin ubuntu-24.04 and rerun. No browser results accepted from failed run.
+
+## Baseline browser review and local repairs
+Run 49503234783 PASS: 30 PNGs, 28 functional checks, 0 page errors, 0 external browser requests. Artifact 16860917121 ZIP SHA256 5886397df385d5f4c310db775e90a853311998e4e186be5a64a892fa58092b22 verified; all 30 PNG SHA256 match report, all decoded at expected width and at least viewport height. Manual contact-sheet review found unpadded legal/article headings and footer blank space on short pages. Header source confirmed mobile download CTA hidden without alternative. Added shared section class, flex page shell and mobile menu CTA. Added geometry assertions for headings/footer and mobile CTA assertion; actual 404 HTTP status asserted. Original UI parity remains HOLD. Baseline and revised screenshots retained as CI artifacts, measurement records committed after successful repeat. No original server requests.\n
