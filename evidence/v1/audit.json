@@ -1,0 +1,1722 @@
+{
+  "origin": "https://www.gaidly.com",
+  "records": [
+    {
+      "url": "https://www.gaidly.com/robots.txt",
+      "kind": "robots",
+      "status": 200,
+      "mime": "text/plain",
+      "bytes": 64,
+      "sha256": "e75e2f52ffe17489f65203b508164909b02fabfcb4001c7b0718b6858d6ca208"
+    },
+    {
+      "url": "https://www.gaidly.com/",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 379577,
+      "sha256": "ef51a85bd881019c6365563d8a1e1bcc749e6824b4738ff828cfac7b1c65840c",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/about",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 168714,
+      "sha256": "b51396ade0468622a1598f7b41d3508c488c551503c7c523baa6ca2e5ec02ab0",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/blog",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 197304,
+      "sha256": "29ed6f363459abe3490a67ed4f877fb75e8dab1ce926965f7a9b46f220e4ca27",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/help",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 114980,
+      "sha256": "e8b23e921dce9f73b64c7936ded8bf6720d10d7daaf7a9bbc0497d7d9e1be989",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/terms",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 168224,
+      "sha256": "f799103e045ab83b6a25584be4e353c8c544a4ccf4bd768f0127d16a321dcb2e",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/privacy",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 169848,
+      "sha256": "e4b1f0aaee73c0789173d0d0e6488340673bffc383243d447b8d3487ccbb0694",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/eula",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 151457,
+      "sha256": "4471970122ab26a8bd52354d52e93d05bae88f00348100f4b9dff78eee7bde33",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 116144,
+      "sha256": "989ea71abd62b7b2fbacf59bd44ef1a80d0cb1144038610c64c52f84a384d885",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/articles/troubleshooting",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 120534,
+      "sha256": "f89533fc60166e5fb2f41d94e3e33f31a56cc82769306d154e19d450b6768297",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    },
+    {
+      "url": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset",
+      "status": 200,
+      "mime": "font/woff2",
+      "bytes": 70080,
+      "sha256": "f7247be174dd52cec54ff58ec32a751e90ba927ef79f052d979813f727234399"
+    },
+    {
+      "url": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset",
+      "status": 200,
+      "mime": "font/woff2",
+      "bytes": 65164,
+      "sha256": "e63929db58bf70fd85132c9825ad50e55efc5f26136dd998c0e263d0ddcc231b"
+    },
+    {
+      "url": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1190,
+      "sha256": "9cf9a0daec575b8f4e74f3608932bd9b1ad194681bc46e7964ac35359820110a"
+    },
+    {
+      "url": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1188,
+      "sha256": "c9109631ad1286a50c6cc7a3c7f6c12df08bab4339a909e5b0a2ce1a6481f397"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/japan-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 3134,
+      "sha256": "4c76e4dda83e3a12d9bc472942704de427d4c06754aa1a52bb1d8981f608d078"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/italy-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 5692,
+      "sha256": "e0fec23a399ea274d0cf19252e3b4f2e941f5f387ab14a95d4a2813064efe311"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/madrid-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 5868,
+      "sha256": "8ed434191fb7bb7074c7d9f287a258feafc25abf4bf00a1dc686c166ac2659d1"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/sydney-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 4066,
+      "sha256": "1ab07ac26fdb26aa6177662cbf2ed370f6b97ef2c58bd16f66ef03c0d70e49eb"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/brazil-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 1994,
+      "sha256": "234a22dbbf582b030ec2cbfcc39e096915bc3cb6feea140a149bc203aeefc033"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/lisboa-thumb.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 5034,
+      "sha256": "486b89af3a96401795e8441bf285e00ea5fdfa2cff07a1264c1bd570c5f23a3a"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/japan-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 568,
+      "sha256": "6ed8454a21e00b5873487a5b10adef5ca869281fdd13be049c019be97637f729"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/lisboa.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 52262,
+      "sha256": "f6d114004768c9856c75dcea6a043173a55e839d5174faec777edc622044cf14"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/avatar.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 1572,
+      "sha256": "6d944afd105b49f6d8e3d30ab54dcb36c908beb25bcf82f390d35ce14b83a190"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/seal.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 2237,
+      "sha256": "d23a6137a192037930072e5dd2ff9689008740a0af1b02bf26ab25b58eeb66b6"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/japan.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 22162,
+      "sha256": "ff418d53bb323f1397676991c57a7b93dda600d65c71b37dbafe3453828e8e3d"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/italy.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 32624,
+      "sha256": "04bf22ec9c188812abbfb39477f692af812a93437c9fa642112474446b5cac31"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/top.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 8516,
+      "sha256": "776fe93b5246331e5984f98e36255d8e55ccd78874876eb9b8443b23cc545817"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/pill-adventure.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3856,
+      "sha256": "704e4df4bf85ea709b2230cfced644af6a604471616be19e0144ee634a57a328"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/pill-beach.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3971,
+      "sha256": "d8acf5251b8a3c910f02857e9b6e9acd7dc0bc081c5820b61a88c6d055f7332e"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/pill-budget.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1879,
+      "sha256": "ab7168f5be74b1419ae4039f11ace99e018635128b75d7d167b8dfd44ac9fad2"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/pill-cafes.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 6841,
+      "sha256": "999168b2fb4e1344ac1115093af656a10abb9ee503c38b94d21ea449f608dddd"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/chevron.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 881,
+      "sha256": "61ab5ae0014d6856ea0f7a0b9665dd1ec699be54fb1079bed2dc6bd6975113c0"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/cards-row.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 7922,
+      "sha256": "ad5a68d7d18fa7928bb4e37085743ba02bd8489cdea8518d8916f29c8d8664f5"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/tab-home.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 2616,
+      "sha256": "d0c96d9ef1711bb137fb721980ee6977758d42406efd0c244206b55f7d2d0fb9"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/tab-explore.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1970,
+      "sha256": "02c33bc0a85883acc96a16eb4e4b2280551da72dd9df4c1d843ee5b1f468722c"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/tab-chats.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1762,
+      "sha256": "3bc78ca1cbf3248301ad3470a7d974dd23c34870f3cee603cf93ecfdef48b555"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/tab-profile.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3066,
+      "sha256": "ad8e19d1519df204cb8f25862323988acc219e0d1d48ca1c366397e4cfe0b25f"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/tab-search.svg",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 2851,
+      "sha256": "1cebd48c67f92cb944b20acf002aab78782730725d2d2000be39238381c0125b"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/italy-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 808,
+      "sha256": "afe0a4a574e82e22b2c5ab241b8d2da0dd38e61a6eb585ad4547e04a4aab6987"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/madrid-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 626,
+      "sha256": "d53ddaf0972109db5ebca8a76c062bb056c8b6225224e2ddd956bb1e1b9ade98"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/sydney-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 602,
+      "sha256": "5fa6c5cafe964b4f611bf5dc1802caa2c050b5df0346488a5f955e9c25a7060f"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/brazil-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 536,
+      "sha256": "34c2d09a4ffce0421acabdb8d3cecd0a7957195acc8b71d3336f7e2411f81a2f"
+    },
+    {
+      "url": "https://www.gaidly.com/home/hero/app/lisboa-bg.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 722,
+      "sha256": "ff3df7ba59491cd14fb8e1f887cd88914d32e4d3ad6c9f43f173aa847db50fc8"
+    },
+    {
+      "url": "https://www.gaidly.com/about/postcards/madrid.webp",
+      "kind": "asset",
+      "status": 200,
+      "mime": "image/webp",
+      "bytes": 289904,
+      "sha256": "40a3ce927001784ad89dd4166d840a33db38d0377c9435f3e330132251af4da4"
+    },
+    {
+      "url": "https://www.gaidly.com/blog/introducing-gaidly",
+      "kind": "page",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 232260,
+      "sha256": "e980e220e52c0c7ee77e6b01bcc5004e5f24838153b9b8ac748af9e723fa8934",
+      "markers": [
+        "/_next/",
+        "__next_f"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/japan-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/italy-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/madrid-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/sydney-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/brazil-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/lisboa-thumb.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/japan-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/lisboa.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/avatar.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/seal.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/japan.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/italy.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/top.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/pill-adventure.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/pill-beach.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/pill-budget.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/pill-cafes.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/chevron.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/cards-row.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/tab-home.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/tab-explore.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/tab-chats.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/tab-profile.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/tab-search.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/italy-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/madrid-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/sydney-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/brazil-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/home/hero/app/lisboa-bg.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/about/postcards/madrid.webp",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/about",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog/introducing-gaidly",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/articles/troubleshooting",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/help",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/terms",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/privacy",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/eula",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-events-on-gaidly",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/articles/troubleshooting",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/fonts/sf-pro-expanded.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/fonts/sf-pro.woff2",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/ui/apple-logo-white.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/ui/apple-logo-black.svg",
+      "kind": "asset"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/about",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/blog",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/help",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/terms",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/eula",
+      "kind": "page"
+    },
+    {
+      "from": "https://www.gaidly.com/blog/introducing-gaidly",
+      "to": "https://www.gaidly.com/privacy",
+      "kind": "page"
+    }
+  ],
+  "stop_reason": null,
+  "method": "bounded metadata only; literal dependency candidates",
+  "requests": 45,
+  "queued_remaining": 0,
+  "valid_maps": 0
+}
