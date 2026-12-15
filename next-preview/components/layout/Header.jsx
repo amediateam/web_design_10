@@ -1,0 +1,4 @@
+'use client';
+import Link from 'next/link';
+import {useState} from 'react';
+export default function Header(){const [open,setOpen]=useState(false);return <header className="site-header"><Link className="brand" href="/" onClick={()=>setOpen(false)}>Travel preview<span aria-hidden="true">↗</span></Link><button className="menu-toggle secondary" aria-expanded={open} aria-controls="primary-nav" onClick={()=>setOpen(!open)}>{open?'Close menu':'Menu'}</button><nav id="primary-nav" aria-label="Main" data-open={open}>{[['/#features','Features'],['/#creators','Creators'],['/blog','Blog'],['/about','About'],['/help','Help']].map(([p,l])=><Link key={p} href={p} onClick={()=>setOpen(false)}>{l}</Link>)}</nav><a className="download button" href="https://apps.apple.com/us/app/gaidly-trip-planner-guide/id6737782347">Download app</a></header>}

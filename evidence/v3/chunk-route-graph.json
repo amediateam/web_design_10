@@ -1,0 +1,843 @@
+{
+  "method": "V2 SHA256 groups; observed route edges normalized by path; no internal module semantics",
+  "graph": [
+    {
+      "kind": "js",
+      "sha256": "a920bf4961aa7d71f1447cc66ebe111bf1a4f60266a295b555db5a2c9893d0e0",
+      "bytes": 28593,
+      "paths": [
+        "/_next/static/chunks/0g0bexb.w1hkh.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "53145eed8e5beab5e0632b9095a58cb11f346fdb487cf6a630707e082b28276e",
+      "bytes": 191497,
+      "paths": [
+        "/_next/static/chunks/0fk33p7ihdeag.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "IntersectionObserver",
+        "fetch("
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "7156e005033f77d6a89fda85e1fc803357733f6dce256c77d339d1fdc696132e",
+      "bytes": 226465,
+      "paths": [
+        "/_next/static/chunks/0r5n9xaeyh.pb.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "__next_f",
+        "react-dom",
+        "matchMedia"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "6dd2d501082872c1c06ce3438b438447be4faf11a1b629b0ed2bc9d62864eaad",
+      "bytes": 11009,
+      "paths": [
+        "/_next/static/chunks/turbopack-0yxtgxqnmdjoa.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "fetch("
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "d37ffd7ff62a5ecd531bdc1e84e8078034c65525cde9d0b94a37637de1e9bd1b",
+      "bytes": 3380,
+      "paths": [
+        "/_next/static/chunks/0x.73w57rn4ou.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "d8484402496b02c73fbce5b789c199a4c8a3f889d9b53f9dd891d41d9d107f76",
+      "bytes": 54418,
+      "paths": [
+        "/_next/static/chunks/0y97i_ylfppf-.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "869db006ffbfc56c237aea07329a58048f8d69db5815e5c23067edc555923c28",
+      "bytes": 29612,
+      "paths": [
+        "/_next/static/chunks/0wpc.759vfdj0.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "4081884b31b8d065df69d7e082cc5a4da388df949bfbeccba8f1a3c11f856db8",
+      "bytes": 24532,
+      "paths": [
+        "/_next/static/chunks/0ck3e80.5154z.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "577b005ddcee2787f74e89f951c59ae63e7a84722a9ab826f09aff6a944dc828",
+      "bytes": 563419,
+      "paths": [
+        "/_next/static/chunks/0hwq~8a3ijx25.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia",
+        "fetch("
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "054f53e34a3a15fb684a6e9811dc7d9c779a3d8c4af6ecbcbb2cc9a2f5b5ac4d",
+      "bytes": 73073,
+      "paths": [
+        "/_next/static/chunks/15wkqmx3d-tnj.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "e11cba64e50f6c61dc660fc31ef12a89e475a0f3cccaa8c385a012557dcf5e41",
+      "bytes": 35780,
+      "paths": [
+        "/_next/static/chunks/13eik3x04utq9.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "matchMedia"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "1603854418c1856a1f333f9644fec67a4e51f6aea899aab5e249f28ce4c60450",
+      "bytes": 18767,
+      "paths": [
+        "/_next/static/chunks/17l3h3tc7o2rd.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "c40f16b4ccef4d297d6d76c5555a8dd4f461cfb9841c5006384505378c7d2297",
+      "bytes": 100690,
+      "paths": [
+        "/_next/static/chunks/08x.n51o..tkx.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "704b31610ad94e2edfb469258c1a5d76b90f93a5d99e9758b8dd1b1d565b9abb",
+      "bytes": 92039,
+      "paths": [
+        "/_next/static/chunks/0xv6e_2dy_pmi.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "d65bc700019d497612885d86ce3b8cdce230798a54f59a24aec2f064a9a0596b",
+      "bytes": 1861,
+      "paths": [
+        "/_next/static/chunks/13jq6vsgdag97.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/blog/introducing-events-on-gaidly",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "77dd1cf94a4a7648d8988b04ef96f02f2b83a4c8fb22235e9342c8bf959121f8",
+      "bytes": 100690,
+      "paths": [
+        "/_next/static/chunks/0zgbxtn6ik.wd.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/blog/introducing-events-on-gaidly",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "bytes": 112594,
+      "paths": [
+        "/_next/static/chunks/03~yq9q893hmn.js"
+      ],
+      "markers": [
+        "XMLHttpRequest"
+      ],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "758ee1ece45155758abfdbb55284eec5536508284a4834924fb3e7ae234b2ba9",
+      "bytes": 22111,
+      "paths": [
+        "/_next/static/chunks/04-0a35ob7llh.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/about"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "76d0d9d855a61e3a24c646dde7cd4bcb384a3c0c54673612a965de0e89bf878c",
+      "bytes": 100690,
+      "paths": [
+        "/_next/static/chunks/0xmxh7tcuxlo7.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "IntersectionObserver",
+        "ResizeObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "0175533f8c985ea189c35da2b06b897241a8c7d128c4af325af2e73344fbf568",
+      "bytes": 25026,
+      "paths": [
+        "/_next/static/chunks/0~i~e_rtiaac_.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "ResizeObserver"
+      ],
+      "routes": [
+        "/blog"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "8f7db808cef08326e7aa951313f1295a9259829bc92d3712931cd63bc3614918",
+      "bytes": 96319,
+      "paths": [
+        "/_next/static/chunks/10ieagf729._7.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "fetch(",
+        "XMLHttpRequest"
+      ],
+      "routes": [
+        "/blog",
+        "/blog/introducing-events-on-gaidly",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "a0b465dd1c2f8385b668d6572403f2e9d07ae058571d7333d0f8a29fc3eabb67",
+      "bytes": 1645,
+      "paths": [
+        "/_next/static/chunks/0sqnqp3f_khjc.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "1356a1ef1291701b1094dddb5a97ae7f637859e9ff745983268c8dcfc8a01a3b",
+      "bytes": 34689,
+      "paths": [
+        "/_next/static/chunks/111kf815268th.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "IntersectionObserver",
+        "matchMedia"
+      ],
+      "routes": [
+        "/blog/introducing-events-on-gaidly",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "787aa6b53d5b437f3ba8f563e0437e0cb5099926713948a6e178247eb5b0c1bc",
+      "bytes": 780,
+      "paths": [
+        "/_next/static/chunks/15i_qyg~wfsi6.js"
+      ],
+      "markers": [
+        "TURBOPACK"
+      ],
+      "routes": [],
+      "scope": "TRANSITIVE_OR_UNASSIGNED",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "91510e3591847944acbd74aa1b8fc34b9e3d8eed0581ad65eeadfdaf25a7a553",
+      "bytes": 12969,
+      "paths": [
+        "/_next/static/chunks/007.hd0qenibp.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "getContext("
+      ],
+      "routes": [],
+      "scope": "TRANSITIVE_OR_UNASSIGNED",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "495e529e963e2ff03923c9fdbb03d311ea3a5ac2154dbe678a1d57f027687307",
+      "bytes": 83091,
+      "paths": [
+        "/_next/static/chunks/0bdctgiv5u6zm.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "requestAnimationFrame",
+        "getContext("
+      ],
+      "routes": [],
+      "scope": "TRANSITIVE_OR_UNASSIGNED",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "186454f4d16e61bd2ef23564f608dfb12c7555ec0b4875dd69d69b4b23e9fb71",
+      "bytes": 24595,
+      "paths": [
+        "/_next/static/chunks/0amkrem2zgbg4.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "XMLHttpRequest"
+      ],
+      "routes": [],
+      "scope": "TRANSITIVE_OR_UNASSIGNED",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "js",
+      "sha256": "83e60fb44df219b4e1ae1cd4354588fe65a7321a43faccc1e6ac89e66fbd0ca1",
+      "bytes": 1704,
+      "paths": [
+        "/_next/static/chunks/0dqwe2hh-rv1x.js"
+      ],
+      "markers": [
+        "TURBOPACK",
+        "XMLHttpRequest"
+      ],
+      "routes": [],
+      "scope": "TRANSITIVE_OR_UNASSIGNED",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "27d5873f07d743ea6424232fb8e3af6f85a6ed0cfb7df26019b738adb7df0fc5",
+      "bytes": 82652,
+      "paths": [
+        "/_next/static/chunks/07u5.yvfiqfpv.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "c277bd079a634533f27185b6808c3b112116333082ab167c604ba3b1f8e3e0c2",
+      "bytes": 1023,
+      "paths": [
+        "/_next/static/chunks/09miecg~ms.kw.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "1fd610b55581c6ac3be997a03c6333b8a47c7e835add8e623a7bdfc244711d4f",
+      "bytes": 7738,
+      "paths": [
+        "/_next/static/chunks/0bniobwxh3zng.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "aeaa8bcdf9faa203ad56eb1aefdd4b9ce2435442d74ce907d5e2255a4f901a4b",
+      "bytes": 5838,
+      "paths": [
+        "/_next/static/chunks/0q1oeg~b7mj4g.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "78959ff26689a9f2dcb42802a21c720d5b5365741eb9f5ea525f0589feb904b0",
+      "bytes": 1914,
+      "paths": [
+        "/_next/static/chunks/09wr42j2~-46o.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "a653411d8559877d6e73908bfc6a93711c4848726cbe123743e61d7e58289589",
+      "bytes": 1236,
+      "paths": [
+        "/_next/static/chunks/0_~678yhv_hqb.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "e58dbe7ced3f1ee03402ad9cb67adb4be7f5801251929232056acd5ad56046f8",
+      "bytes": 11876,
+      "paths": [
+        "/_next/static/chunks/0c88o7ql2b8d~.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "e57d4aae6a9c02d364fd886135cbba5f312e9a6221acc8be99bdf539885d30f3",
+      "bytes": 10077,
+      "paths": [
+        "/_next/static/chunks/08gtm_y6s4pwb.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "9a9eb231805501e8fe1263715d76bd92409d34c2afb0dd7246e043a53ae6d98b",
+      "bytes": 6218,
+      "paths": [
+        "/_next/static/chunks/0lt~syh7yqjz7.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "648b037576164760c87e3afeae0a5eeeb7784ecdd75a2149b8d139274b63a1e8",
+      "bytes": 3352,
+      "paths": [
+        "/_next/static/chunks/0p4hwiphwy797.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/",
+        "/about",
+        "/blog",
+        "/help",
+        "/terms",
+        "/privacy",
+        "/eula",
+        "/blog/introducing-events-on-gaidly",
+        "/articles/troubleshooting",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "ALL_OBSERVED_ROUTES",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "dffbe3ed938831e15a3e014c2504cc701c98aa9cef9bac1f59d1cf0bc0f46f01",
+      "bytes": 3919,
+      "paths": [
+        "/_next/static/chunks/0gz~3-rmevvvc.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/about"
+      ],
+      "scope": "SINGLE_OBSERVED_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    },
+    {
+      "kind": "css",
+      "sha256": "8fd4f46f57e7e3ece0b7035f7d44e129a145d2915bc56bf2cf4d43c2cbbe7718",
+      "bytes": 5926,
+      "paths": [
+        "/_next/static/chunks/02wyoyij~ifs8.css"
+      ],
+      "markers": [],
+      "routes": [
+        "/blog",
+        "/blog/introducing-events-on-gaidly",
+        "/blog/introducing-gaidly"
+      ],
+      "scope": "MULTI_ROUTE",
+      "moduleIds": "HOLD_NO_SOURCE_BODY"
+    }
+  ]
+}

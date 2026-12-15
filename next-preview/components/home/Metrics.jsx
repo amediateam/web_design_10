@@ -1,0 +1,2 @@
+import Section from '../shared/Section';
+export default function Metrics(){return <Section id="metrics" title="Made for curious travelers"><div className="metric-grid">{[['6','Sample regions'],['3','Demo planning modes'],['4','Illustrative tools']].map(([v,t])=><div key={t}><strong>{v}</strong><p>{t}</p></div>)}</div><p className="muted">Preview fixture counts, not original business statistics.</p></Section>}

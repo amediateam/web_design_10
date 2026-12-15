@@ -1,2 +1,3 @@
-import ReferencePage from '../../components/ReferencePage';
-export default function Page(){return <ReferencePage path="/about" title="About"/>}
+import Section from '../../components/shared/Section';
+import TravelCard from '../../components/shared/TravelCard';
+export default function Page(){return <><section className="section"><p className="kicker">About</p><h1>Travel, made easier</h1><p>Independent preview of the about page.</p></section><Section id="about-gallery" title="Postcards from the journey"><div className="card-grid">{['City','Coast','Mountains'].map((x,i)=><TravelCard key={x} title={x} subtitle="Synthetic postcard" tone={i}/>)}</div></Section><Section id="about-mission" title="Our mission"><p>Original company content not recovered.</p></Section><Section id="about-team" title="Team"><p>Original team details and photos not included.</p><a href="https://www.gaidly.com/about">Original about page</a></Section></>}

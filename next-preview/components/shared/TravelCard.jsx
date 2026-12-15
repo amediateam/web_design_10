@@ -1,0 +1,1 @@
+export default function TravelCard({title,subtitle,tone=0}){return <article className="travel-card"><div className={'landscape tone-'+tone} aria-hidden="true"><i/><i/><i/></div><div className="card-body"><p className="kicker">{subtitle}</p><h3>{title}</h3></div></article>}

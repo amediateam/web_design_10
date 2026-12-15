@@ -1,3 +1,10 @@
-import Planner from '../components/Planner';
-import Signup from '../components/Signup';
-export default function Home(){return <><section className="hero"><p>Recovery laboratory</p><h1>Find a place. Make a plan.</h1><p>Local interface preview with synthetic data.</p></section><Planner/><section><h2>Explore destinations</h2><p>Travel cards and original media remain under investigation.</p></section><section id="creators"><h2>Creator tools</h2><Signup kind="creator"/></section><section><h2>Newsletter</h2><Signup kind="newsletter"/></section></>}
+import Hero from '../components/home/Hero';
+import PressStrip from '../components/home/PressStrip';
+import Planner from '../components/home/Planner';
+import CreatorShowcase from '../components/home/CreatorShowcase';
+import DestinationExplorer from '../components/home/DestinationExplorer';
+import Features from '../components/home/Features';
+import CreatorWaitlist from '../components/home/CreatorWaitlist';
+import Metrics from '../components/home/Metrics';
+import DeviceShowcase from '../components/home/DeviceShowcase';
+export default function Home(){return <><Hero/><PressStrip/><Planner/><CreatorShowcase/><DestinationExplorer/><Features/><CreatorWaitlist/><Metrics/><DeviceShowcase/></>}

@@ -1,0 +1,41 @@
+name: GAIDLY V3 offline architecture and browser QA
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['next-preview/**','qa/**','scripts/verify_v3.py','evidence/v3/**','.github/workflows/recovery-v3.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/verify_v2.py && python3 scripts/verify_v3.py && python3 -m unittest discover -s scripts -p 'test_*.py'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund && npm test && npm run build
+      - run: cd next-preview && npm ci --no-audit --no-fund && npm run build
+      - name: Install isolated browser QA dependency
+        run: |
+          npm install --prefix "$RUNNER_TEMP/gaidly-qa" --no-audit --no-fund playwright@1.51.1
+          "$RUNNER_TEMP/gaidly-qa/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Local browser tests
+        run: |
+          (cd next-preview && npm run start -- --port 4173) > /tmp/gaidly-v3.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://localhost:4173/ >/dev/null; then break; fi; sleep 1; done
+          NODE_PATH="$RUNNER_TEMP/gaidly-qa/node_modules" node qa/v3-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gaidly-v3-local-browser
+          path: evidence/v3/browser/
