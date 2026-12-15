@@ -1,0 +1,3 @@
+import {modes} from '../../data/demo.js';
+import {useSelection} from '../../hooks/useSelection.js';
+export default function TripPlanner(){const [mode,setMode]=useSelection(modes);return <section className="section" id="features"><h2>Planning options</h2><div className="tabs">{modes.map(m=><button key={m} aria-pressed={m===mode} onClick={()=>setMode(m)}>{m}</button>)}</div><p role="status">{mode} preview — original generation service not connected.</p></section>}

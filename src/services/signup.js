@@ -1,0 +1,2 @@
+// TODO: inferred from build — no API contract verified. No personal data sent or stored.
+export function submitPreview(kind){if(!['creator','newsletter'].includes(kind))throw new Error('Unknown form');return {ok:false,message:'Preview only. The original service is not connected; nothing was submitted.'}}

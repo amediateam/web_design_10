@@ -1,0 +1,2 @@
+import {featureItems} from '../../data/demo.js';
+export default function FeatureShowcase(){return <section className="section"><h2>Feature overview</h2><div className="cards">{featureItems.map(t=><article key={t} className="card"><h3>{t}</h3><p>Publicly described feature; runtime not recovered.</p></article>)}</div></section>}

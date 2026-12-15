@@ -1,0 +1,4 @@
+import {regions,destinations} from '../../data/demo.js';
+import {filterByRegion} from '../../utils/filter.js';
+import {useSelection} from '../../hooks/useSelection.js';
+export default function DestinationExplorer(){const [region,select]=useSelection(regions);return <section className="section"><h2>Explore destinations</h2><div className="tabs">{regions.map(r=><button key={r} onClick={()=>select(r)} aria-pressed={r===region}>{r}</button>)}</div><div className="cards">{filterByRegion(destinations,region).map(d=><article className="card" key={d.id}><small>{d.region}</small><h3>{d.title}</h3><small>Sample data</small></article>)}</div></section>}

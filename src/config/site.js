@@ -1,0 +1,4 @@
+export const origin='https://www.gaidly.com';
+export const appStore='https://apps.apple.com/us/app/gaidly-trip-planner-guide/id6737782347';
+export const pages=[{path:'/about',label:'About'},{path:'/blog',label:'Blog'},{path:'/help',label:'Help'},{path:'/terms',label:'Terms'},{path:'/privacy',label:'Privacy'},{path:'/eula',label:'EULA'}];
+export const articles=[{path:'/blog/introducing-events-on-gaidly',label:'Events'},{path:'/blog/your-trip-in-your-pocket',label:'Mobile travel planning'},{path:'/blog/from-saved-reels-to-a-real-trip',label:'Travel inspiration'},{path:'/articles/troubleshooting',label:'Troubleshooting'}];

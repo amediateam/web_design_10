@@ -1,0 +1,6 @@
+import {Link} from 'react-router-dom';
+import {pages,appStore} from '../../config/site.js';
+import {SignupForm} from '../shared/SignupForm.jsx';
+import {useState} from 'react';
+export function Header(){return <header className="header"><Link to="/" className="brand">Travel preview</Link><nav aria-label="Main"><a href="/#features">Features</a><a href="/#creators">Creators</a><Link to="/blog">Blog</Link><Link to="/about">About</Link></nav><a className="button" href={appStore}>Download app</a></header>}
+export function Footer(){const [open,setOpen]=useState(false);return <footer className="section"><nav aria-label="Footer">{pages.map(p=><Link key={p.path} to={p.path}>{p.label}</Link>)}</nav><SignupForm kind="newsletter"/><button onClick={()=>setOpen(v=>!v)} aria-expanded={open}>Cookie preferences</button>{open&&<p role="status">This preview has no optional tracking. Original preference system is not recovered.</p>}<small>Independent recovery preview · Not the original service.</small></footer>}

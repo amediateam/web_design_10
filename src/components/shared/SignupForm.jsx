@@ -1,0 +1,3 @@
+import {useState} from 'react';
+import {submitPreview} from '../../services/signup.js';
+export function SignupForm({kind}){const [status,setStatus]=useState('');const creator=kind==='creator';function submit(e){e.preventDefault();setStatus(submitPreview(kind).message)}return <form onSubmit={submit}><h3>{creator?'Creator application':'Newsletter'}</h3>{creator&&<label>Full name<input name="name" autoComplete="name" required/></label>}<label>Email<input type="email" name="email" autoComplete="email" required/></label><button type="submit">{creator?'Join waitlist':'Subscribe'}</button><p role="status">{status}</p></form>}

@@ -1,0 +1,2 @@
+import {SignupForm} from '../shared/SignupForm.jsx';
+export default function CreatorWaitlist(){return <section className="section" id="creators"><h2>Creator tools</h2><SignupForm kind="creator"/></section>}

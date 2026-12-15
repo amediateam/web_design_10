@@ -1,0 +1,3 @@
+import {Link,useLocation} from 'react-router-dom';
+import {origin,pages,articles} from '../config/site.js';
+export default function ReferencePage({missing=false}){const {pathname}=useLocation();const entry=[...pages,...articles].find(p=>p.path===pathname);return <section className="section"><h1>{missing?'Page not found':entry?.label??'Unverified article'}</h1><p>{missing?'This route is not in the preview.':'Original page content has not been reconstructed.'}</p>{entry&&<a href={origin+entry.path}>Read the original page</a>}{['/blog','/help'].includes(pathname)&&<ul>{articles.filter(a=>a.path.startsWith(pathname==='/blog'?'/blog/':'/articles/')).map(a=><li key={a.path}><Link to={a.path}>{a.label}</Link></li>)}</ul>}<p><Link to="/">Back to home</Link></p></section>}

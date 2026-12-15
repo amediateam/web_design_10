@@ -1,0 +1,6 @@
+node_modules/
+dist/
+evidence/audit.json
+.env*
+!.env.example
+__pycache__/

@@ -1,0 +1,2 @@
+import {appStore} from '../../config/site.js';
+export default function HeroSection(){return <section className="section hero"><p className="eyebrow">Recovery prototype</p><h1>Find a place. Make a plan.</h1><p>Explore the travel-planning interface with sample content.</p><div className="actions"><a className="button" href={appStore}>Download app</a><a href="#creators">For creators</a></div><div className="mock" aria-label="Illustrative app preview"><span>Explore</span><div className="card">Weekend ideas</div><div className="card">Places to discover</div></div></section>}

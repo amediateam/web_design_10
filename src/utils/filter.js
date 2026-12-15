@@ -1,0 +1,1 @@
+export function filterByRegion(items,region){return items.filter(item=>item.region===region)}
